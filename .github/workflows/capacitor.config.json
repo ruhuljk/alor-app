@@ -1,0 +1,6 @@
+{
+  "appId": "org.alorsondhane.members",
+  "appName": "আলোর সন্ধানে",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
